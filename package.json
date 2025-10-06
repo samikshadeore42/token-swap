@@ -1,0 +1,17 @@
+{
+  "name": "token-swap",
+  "version": "1.0.0",
+  "description": "Backend service for token swapping",
+  "private":true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "dev": "npm run dev --workspaces"
+  },
+  "keywords": ["web3","defi","token-swap","ethereum"],
+  "author": "Samiksha Deore",
+  "license": "MIT"
+}

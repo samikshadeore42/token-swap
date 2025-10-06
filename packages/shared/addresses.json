@@ -1,0 +1,17 @@
+{
+  "sepolia": {
+    "Router": "0xeE567Fe1712Faf6149d80dA1E6934E354124CfE3",
+    "WETH": "0xfff9976782d46cc05630d1f6ebab18b2324d6b14",
+    "Swapper": "0xF9e3D808C103d2EfF4b90a61b32CcE8C2a13516a",
+    "TokenA": "0xdD74045f1ef631Cd94a34396D9D0216dEC4A80c9",
+    "TokenB": "0xB7222f8a8ef5E38A62eabaB8084798301B688771",
+    "chainId": 11155111
+  },
+  "localhost": {
+    "Router": "0x0000000000000000000000000000000000000001",
+    "Swapper": "0x8AC0CE175f8E11f907e04652067c995085A352b5",
+    "TokenA": "",
+    "TokenB": "",
+    "chainId": 31337
+  }
+}
