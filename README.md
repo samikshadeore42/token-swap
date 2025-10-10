@@ -53,10 +53,6 @@ token-swap/
   - `SEPOLIA_RPC_URL`
   - `SEPOLIA_PRIVATE_KEY`
   - `ETHERSCAN_API_KEY`
-- Optional (bonus cross-chain):
-  - `POLYGON_AMOY_RPC_URL`
-  - `POLYGON_AMOY_PRIVATE_KEY`
-  - `POLYGONSCAN_API_KEY`
 
 ## Development Workflow
 - **Contracts**
@@ -74,7 +70,6 @@ token-swap/
 ## Testing
 - Unit: slippage/deadline, event emission, happy/revert paths.
 - Integration: testnet/fork with Uniswap router.
-- Coverage: optional (not mandatory for PS, deferred with Hardhat 3).
 
 ## Security and Gas Notes
 - Token and router allowlist enforced.
@@ -89,9 +84,7 @@ token-swap/
 
 ## Submission Checklist
 - Code: contracts, backend, UI.
-- Docs: features, architecture, deployment, testing.
-- Deploy scripts and addresses.
-- Demo video link included.
+- Demo video link: [Video](https://drive.google.com/file/d/1qNY2TsrJe3j6voX-CmmSEzeHP45tL28W/view?usp=drive_link)
 
 ---
 
